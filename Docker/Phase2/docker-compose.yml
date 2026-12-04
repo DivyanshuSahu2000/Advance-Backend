@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: ./Backend
+    ports:
+      - 8000:5000
+  frontend:
+    build: ./Frontend
+    ports:
+      - 5173:5173
+  redis:
+    image: redis
+    port:
+      - 6379:6379
