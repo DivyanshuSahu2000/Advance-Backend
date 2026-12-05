@@ -1,13 +1,15 @@
 services:
   backend:
     build: ./Backend
+    env_file:
+      - ./Backend/.env 
     ports:
-      - 8000:5000
+      - 8000:7000
   frontend:
     build: ./Frontend
     ports:
       - 5173:5173
   redis:
     image: redis
-    port:
+    ports:
       - 6379:6379
