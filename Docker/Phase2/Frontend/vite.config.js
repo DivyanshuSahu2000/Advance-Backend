@@ -7,5 +7,8 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+  server: {
+    host: '0.0.0.0'
+  },
   plugins: [react()],
 })

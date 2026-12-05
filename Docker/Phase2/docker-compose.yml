@@ -8,7 +8,7 @@ services:
   frontend:
     build: ./Frontend
     ports:
-      - 5173:5173
+      - 5174:5173
   redis:
     image: redis
     ports:
